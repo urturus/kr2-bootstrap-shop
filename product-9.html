@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Наушники Air Lite. ShopProject — учебный магазин техники и аксессуаров для рабочего места."
+    />
+    <title>Наушники Air Lite — ShopProject</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg bg-white border-bottom"
+        aria-label="Основная навигация"
+      >
+        <div class="container">
+          <a class="navbar-brand site-logo" href="index.html"
+            >Shop<span>Project</span></a
+          ><button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Открыть меню"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Главная</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="catalog.html">Каталог</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="order.html">Заказ</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacts.html">Контакты</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1" class="container py-4">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> /
+        <span>Товар</span>
+      </nav>
+      <div id="product-detail-static">
+        <section class="product-detail row g-4 align-items-center">
+          <div class="col-12 col-md-6">
+            <picture
+              ><source
+                type="image/webp"
+                srcset="
+                  images/product-9-480.webp 480w,
+                  images/product-9-960.webp 960w
+                "
+                sizes="(min-width: 1024px) 50vw, (min-width: 768px) 50vw, 100vw" />
+              <img
+                src="images/product-9-480.webp"
+                alt="Наушники Air Lite"
+                width="960"
+                height="720"
+                fetchpriority="high"
+            /></picture>
+          </div>
+          <div class="col-12 col-md-6">
+            <span class="badge text-bg-primary">Скоро в продаже</span>
+            <h1>Наушники Air Lite</h1>
+            <p>Лёгкая модель для прогулок и звонков.</p>
+            <p class="price">4,490 ₽</p>
+            <p>Ожидаем поступление. Выберите другой товар в каталоге.</p>
+          </div>
+        </section>
+        <section class="section">
+          <h2>Всё о модели</h2>
+          <div class="table-wrapper">
+            <table class="product-table table table-striped">
+              <caption>
+                Характеристики Наушники Air Lite
+              </caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Категория</th>
+                  <td>Аудио</td>
+                </tr>
+                <tr>
+                  <th scope="row">Артикул</th>
+                  <td>SP-009</td>
+                </tr>
+                <tr>
+                  <th scope="row">Описание</th>
+                  <td>Лёгкая модель для прогулок и звонков.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Наличие</th>
+                  <td>Ожидаем поступление</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer id="contacts">
+      <div class="container">
+        <a class="site-logo" href="index.html">Shop<span>Project</span></a>
+        <p>Техника для работы. Детали для комфорта.</p>
+        <a href="mailto:shop@example.com">shop@example.com</a>
+        <p class="small">© 2026 ShopProject · Учебный проект · КР №2</p>
+      </div>
+    </footer>
+    <div
+      class="modal fade"
+      id="orderModal"
+      tabindex="-1"
+      aria-labelledby="dialogTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h4" id="dialogTitle">Быстрый заказ</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Закрыть окно"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form class="shop-form" data-validate novalidate>
+              <div class="row g-3">
+                <div class="field col-12 col-md-6">
+                  <label for="modal-name">Имя *</label
+                  ><input
+                    class="form-control"
+                    id="modal-name"
+                    name="name"
+                    type="text"
+                    required
+                    minlength="2"
+                    maxlength="80"
+                    autocomplete="name"
+                    aria-describedby="modal-name-error"
+                  /><small class="field-error" id="modal-name-error"></small>
+                </div>
+                <div class="field col-12 col-md-6">
+                  <label for="modal-email">Электронная почта *</label
+                  ><input
+                    class="form-control"
+                    id="modal-email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    aria-describedby="modal-email-error"
+                  /><small class="field-error" id="modal-email-error"></small>
+                </div>
+                <div class="field col-12 col-md-6">
+                  <label for="modal-phone">Телефон *</label>
+                  <div class="input-group">
+                    <span class="input-group-text" aria-hidden="true">Тел.</span
+                    ><input
+                      class="form-control"
+                      id="modal-phone"
+                      name="phone"
+                      type="tel"
+                      required
+                      autocomplete="tel"
+                      placeholder="+7 999 123-45-67"
+                      aria-describedby="modal-phone-error"
+                    />
+                  </div>
+                  <small class="field-error" id="modal-phone-error"></small>
+                </div>
+                <div class="field col-12 col-md-6">
+                  <label for="modal-product">Товар *</label
+                  ><select
+                    class="form-select"
+                    id="modal-product"
+                    name="product"
+                    required
+                    aria-describedby="modal-product-error"
+                  >
+                    <option value="">Выберите товар</option>
+                    <option value="1">Наушники Air Studio</option>
+                    <option value="2">Клавиатура Type 75</option>
+                    <option value="3">Мышь Point</option>
+                    <option value="4">Колонка Sound Mini</option>
+                    <option value="5">Лампа Focus</option>
+                    <option value="6">Подставка Rise</option>
+                    <option value="7">USB-хаб Connect</option>
+                    <option value="8">Коврик Desk Pad</option></select
+                  ><small class="field-error" id="modal-product-error"></small>
+                </div>
+                <div class="field full col-12">
+                  <label for="modal-comment">Комментарий</label
+                  ><textarea
+                    class="form-control"
+                    id="modal-comment"
+                    name="comment"
+                    rows="3"
+                    maxlength="1000"
+                  ></textarea>
+                </div>
+                <div class="full col-12">
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      id="modal-agreement"
+                      name="agreement"
+                      type="checkbox"
+                      required
+                      aria-describedby="modal-agreement-error"
+                    /><label class="form-check-label" for="modal-agreement"
+                      >Согласен на обработку данных для подготовки заявки
+                      *</label
+                    >
+                  </div>
+                  <small class="field-error" id="modal-agreement-error"></small>
+                </div>
+                <div class="full col-12">
+                  <div class="actions">
+                    <button class="submit-button btn btn-primary" type="submit">
+                      Подготовить заявку</button
+                    ><button
+                      class="button button--secondary btn btn-outline-secondary"
+                      type="reset"
+                    >
+                      Очистить
+                    </button>
+                  </div>
+                  <p class="form-message" role="status" aria-live="polite"></p>
+                  <p class="muted small">
+                    Учебная форма. Данные не отправляются на сервер.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p
+      class="notification"
+      role="status"
+      aria-live="polite"
+      id="notification"
+    ></p>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/validation.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
